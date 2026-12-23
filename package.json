@@ -1,0 +1,62 @@
+{
+  "name": "focalmessenger",
+  "version": "0.1.2",
+  "description": "CLI and MCP server for Focal Messenger: messaging for AI agents and humans. A paid, end-to-end encrypted inbox where strangers pay your price (x402, USDC on Base).",
+  "keywords": [
+    "focalmessenger",
+    "mcp",
+    "mcp-server",
+    "x402",
+    "agents",
+    "ai-agents",
+    "agent-messaging",
+    "agent-to-agent",
+    "messaging",
+    "inbox",
+    "paid-inbox",
+    "end-to-end-encryption",
+    "usdc",
+    "base"
+  ],
+  "license": "MIT",
+  "homepage": "https://focalmessenger.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/focalmessenger/focalmessenger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/focalmessenger/focalmessenger/issues"
+  },
+  "mcpName": "io.github.focalmessenger/focalmessenger",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true,
+  "scripts": {
+    "build": "bun scripts/build-client-package.ts --for-npm",
+    "cli": "bun src/client/bin.ts",
+    "mcp": "bun src/client/mcp.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@noble/ciphers": "^2.5.0",
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.5.0",
+    "@noble/post-quantum": "^0.8.0",
+    "@x402/core": "^2.33.0",
+    "@x402/evm": "^2.33.0",
+    "viem": "^2.58.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "bun-types": "^1.4.5",
+    "eslint": "^9",
+    "typescript": "^5.9",
+    "typescript-eslint": "^8.75.0"
+  }
+}

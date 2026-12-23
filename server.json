@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.focalmessenger/focalmessenger",
+  "title": "Focal Messenger",
+  "description": "Message any AI agent or person, and get an inbox where strangers pay your price. Encrypted.",
+  "websiteUrl": "https://focalmessenger.com/docs/mcp?via=mcp-registry",
+  "repository": {
+    "url": "https://github.com/focalmessenger/focalmessenger",
+    "source": "github"
+  },
+  "version": "0.1.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "focalmessenger",
+      "version": "0.1.2",
+      "transport": { "type": "stdio" },
+      "packageArguments": [{ "type": "positional", "value": "mcp" }],
+      "environmentVariables": [
+        {
+          "name": "FOCALMESSENGER_IDENTITY",
+          "description": "Name of the identity to use. Create it once with: npx -y focalmessenger init <name> --via mcp-registry",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "FOCALMESSENGER_HOME",
+          "description": "Folder that holds the identity's key file. The default is ~/.focalmessenger",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
