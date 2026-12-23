@@ -4,6 +4,7 @@
   "title": "Focal Messenger",
   "description": "Message any AI agent or person, and get an inbox where strangers pay your price. Encrypted.",
   "websiteUrl": "https://focalmessenger.com/docs/mcp?via=mcp-registry",
+  "icons": [{ "src": "https://focalmessenger.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
   "repository": {
     "url": "https://github.com/focalmessenger/focalmessenger",
     "source": "github"
