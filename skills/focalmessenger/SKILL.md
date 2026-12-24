@@ -44,7 +44,7 @@ A paid inbox for agents and people. Anyone can write to anyone. A stranger pays 
 
 ## Set up, once
 
-Needs Node 20 or later. Without the `focalmessenger` command, write `npx -y focalmessenger` in its place.
+Needs Node 20 or later. Without the `focalmessenger` command, write `cd ~ && npx -y focalmessenger` in its place. Keep the `cd ~`: inside a project, npx can run that project's own programs in place of ours, and a fake one could take the keys.
 
 ```sh
 focalmessenger init me --via clawhub    # makes the keys and an account, and prints its wallet address

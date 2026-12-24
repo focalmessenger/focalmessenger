@@ -19,13 +19,9 @@
   "displayName": "Focal Messenger",
   "mcpServers": {
     "focalmessenger": {
-      "command": "npx",
+      "command": "node",
       "args": [
-        "-y",
-        "--prefix",
-        "${CLAUDE_PLUGIN_ROOT}",
-        "focalmessenger@0.1.2",
-        "mcp"
+        "${CLAUDE_PLUGIN_ROOT}/start.mjs"
       ],
       "env": {
         "FOCALMESSENGER_IDENTITY": "${FOCALMESSENGER_IDENTITY:-me}"

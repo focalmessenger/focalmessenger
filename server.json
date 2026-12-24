@@ -20,7 +20,7 @@
       "environmentVariables": [
         {
           "name": "FOCALMESSENGER_IDENTITY",
-          "description": "Name of the identity to use. Create it once with: npx -y focalmessenger init <name> --via mcp-registry",
+          "description": "Name of the identity to use. Create it once with: cd ~ && npx -y focalmessenger init <name> --via mcp-registry",
           "isRequired": true,
           "format": "string"
         },

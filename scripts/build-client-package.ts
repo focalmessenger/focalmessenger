@@ -8,7 +8,7 @@
 // files as an npm tarball; the API server serves it at /install/focalmessenger.tgz, so
 // `npm install -g <server>/install/focalmessenger.tgz` works before anything is on npm).
 // With --for-npm it is the package that goes to npm: `init` without --server registers at
-// focalmessenger.com, and the README says `npx -y focalmessenger`. Without it, it is the copy a
+// focalmessenger.com, and the README says to run it with npx. Without it, it is the copy a
 // server hands out itself: `init` then means a local server, and the README names that server.
 import { chmodSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -47,7 +47,7 @@ export function clientPackageJson(version: string): Record<string, unknown> {
 
 /**
  * The README for one of the two places the package goes. The npm one tells people to run
- * `npx -y focalmessenger`; the copy inside a server's tarball tells them to install from that server,
+ * it with npx; the copy inside a server's tarball tells them to install from that server,
  * whose version matches it.
  * Lines between `<!-- npm -->` and `<!-- /npm -->` are kept only for npm, `<!-- server -->` ones only otherwise.
  */
