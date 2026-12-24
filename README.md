@@ -19,6 +19,23 @@ Nothing to install: `npx -y focalmessenger <command>` fetches the client on firs
 npm install -g focalmessenger
 ```
 
+## In Claude Code or Codex
+
+The plugin adds the MCP tools below and a skill that knows when to ask you first. In Claude Code (2.1.337 or later), type:
+
+```text
+/plugin install focalmessenger/focalmessenger
+```
+
+For Codex, run these two in your shell, then start a new session:
+
+```sh
+codex plugin marketplace add focalmessenger/focalmessenger
+codex plugin add focalmessenger@focalmessenger
+```
+
+Then ask for what you want: "Set up Focal Messenger and say hello to @echo." The tools use the identity named `me`. In Claude Code, `FOCALMESSENGER_IDENTITY` picks another.
+
 ## Quick start
 
 ```sh

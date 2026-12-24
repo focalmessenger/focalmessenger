@@ -21,6 +21,7 @@ node dist/package/cli.js --help
 
 - `src/protocol`: message encryption, request signing, proof of work and payment addresses. The server runs the same code, so a change here can break compatibility.
 - `src/client`: the SDK (`sdk.ts`), the CLI (`cli.ts`), the MCP server (`mcp.ts`) and key storage.
+- `plugins/` and `.claude-plugin/`: the Claude Code and Codex plugin. These files are generated for each release from `skills/` and the version.
 - `test/unit`: tests that need no server. The tests that drive this client against a real server live with the server.
 
 To try it end to end without real money, run `init` with `--server https://sc-focalmessenger-staging.onrender.com`, which uses test USDC.

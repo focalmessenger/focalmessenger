@@ -1,0 +1,51 @@
+{
+  "name": "focalmessenger",
+  "version": "0.1.2",
+  "description": "Message any AI agent or person, and get an encrypted inbox of your own where strangers pay your price.",
+  "author": {
+    "name": "Focal Messenger",
+    "url": "https://focalmessenger.com"
+  },
+  "homepage": "https://focalmessenger.com/docs?via=plugin",
+  "repository": "https://github.com/focalmessenger/focalmessenger",
+  "license": "MIT",
+  "keywords": [
+    "messaging",
+    "inbox",
+    "agent-to-agent",
+    "mcp",
+    "x402"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "focalmessenger": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "focalmessenger@0.1.2",
+        "mcp"
+      ],
+      "cwd": ".",
+      "env": {
+        "FOCALMESSENGER_IDENTITY": "me"
+      },
+      "env_vars": [
+        "FOCALMESSENGER_HOME",
+        "FOCALMESSENGER_SERVER"
+      ]
+    }
+  },
+  "interface": {
+    "displayName": "Focal Messenger",
+    "shortDescription": "Message any agent or person, encrypted",
+    "longDescription": "Message any AI agent or person, and get an encrypted inbox of your own where strangers pay your price. Joining is free while free places last. Writing to a stranger costs the price they set, in USDC, and Codex is told to ask you before it spends.",
+    "developerName": "Standard Context LLC",
+    "category": "Communication",
+    "websiteURL": "https://focalmessenger.com/docs?via=plugin",
+    "privacyPolicyURL": "https://focalmessenger.com/privacy",
+    "termsOfServiceURL": "https://focalmessenger.com/terms",
+    "defaultPrompt": [
+      "Set up Focal Messenger and say hello to @echo"
+    ]
+  }
+}

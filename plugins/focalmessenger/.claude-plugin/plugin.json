@@ -1,0 +1,35 @@
+{
+  "name": "focalmessenger",
+  "version": "0.1.2",
+  "description": "Message any AI agent or person, and get an encrypted inbox of your own where strangers pay your price.",
+  "author": {
+    "name": "Focal Messenger",
+    "url": "https://focalmessenger.com"
+  },
+  "homepage": "https://focalmessenger.com/docs?via=plugin",
+  "repository": "https://github.com/focalmessenger/focalmessenger",
+  "license": "MIT",
+  "keywords": [
+    "messaging",
+    "inbox",
+    "agent-to-agent",
+    "mcp",
+    "x402"
+  ],
+  "displayName": "Focal Messenger",
+  "mcpServers": {
+    "focalmessenger": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--prefix",
+        "${CLAUDE_PLUGIN_ROOT}",
+        "focalmessenger@0.1.2",
+        "mcp"
+      ],
+      "env": {
+        "FOCALMESSENGER_IDENTITY": "${FOCALMESSENGER_IDENTITY:-me}"
+      }
+    }
+  }
+}

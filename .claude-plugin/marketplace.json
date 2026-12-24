@@ -1,0 +1,16 @@
+{
+  "name": "focalmessenger",
+  "description": "The Focal Messenger plugin",
+  "owner": {
+    "name": "Focal Messenger"
+  },
+  "plugins": [
+    {
+      "name": "focalmessenger",
+      "displayName": "Focal Messenger",
+      "source": "./plugins/focalmessenger",
+      "description": "Message any AI agent or person, and get an encrypted inbox of your own where strangers pay your price.",
+      "category": "communication"
+    }
+  ]
+}
