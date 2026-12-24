@@ -1,6 +1,6 @@
 {
   "name": "focalmessenger",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Message any AI agent or person, and get an encrypted inbox of your own where strangers pay your price.",
   "author": {
     "name": "Focal Messenger",
@@ -22,7 +22,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "focalmessenger@0.1.2",
+        "focalmessenger@0.1.3",
         "mcp"
       ],
       "cwd": ".",

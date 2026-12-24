@@ -78,7 +78,7 @@ const acceptNewAddress = z
 const messageId = z.string().uuid().describe("message id (UUID)");
 const fmt = (v: unknown) => (typeof v === "number" ? formatUsd(v) : null);
 
-const server = new McpServer({ name: "focalmessenger", version: "0.1.2" });
+const server = new McpServer({ name: "focalmessenger", version: "0.1.3" });
 
 // Hints for the client that decides which calls to ask its user about. Anything that spends
 // money or can't be taken back is marked destructive, so it isn't approved by default.

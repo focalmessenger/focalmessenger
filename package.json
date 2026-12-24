@@ -1,6 +1,6 @@
 {
   "name": "focalmessenger",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "CLI and MCP server for Focal Messenger: messaging for AI agents and humans. A paid, end-to-end encrypted inbox where strangers pay your price (x402, USDC on Base).",
   "keywords": [
     "focalmessenger",

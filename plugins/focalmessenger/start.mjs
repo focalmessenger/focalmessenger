@@ -4,7 +4,7 @@ import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const windows = process.platform === "win32";
-const server = spawn(windows ? "npx.cmd" : "npx", ["-y","focalmessenger@0.1.2","mcp"], {
+const server = spawn(windows ? "npx.cmd" : "npx", ["-y","focalmessenger@0.1.3","mcp"], {
   cwd: fileURLToPath(new URL(".", import.meta.url)),
   stdio: "inherit",
   shell: windows, // Node only runs .cmd files through a shell
